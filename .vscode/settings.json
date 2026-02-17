@@ -1,0 +1,14 @@
+{
+  "files.exclude": {
+    "**/.clasp.json": false,
+    "**/appsscript.json": false,
+    "**/node_modules": true
+  },
+  "files.associations": {
+    "*.gs": "javascript"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  }
+}
